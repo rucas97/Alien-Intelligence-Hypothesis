@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.vscode/
+.idea/
+.env
+.venv/
+venv/
+.ipynb_checkpoints/
+data/raw/
+data/private/
