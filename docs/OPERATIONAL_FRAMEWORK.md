@@ -43,6 +43,22 @@ Intelligence should be assessed as a multidimensional profile, not inferred from
 
 These dimensions are candidate indicators. No single dimension is sufficient by itself to establish general intelligence or AIH.
 
+### 3.1 A provisional three-profile distinction
+
+In the first research discussion, we distinguished three conceptual profiles:
+
+**Profile 1 — Competence without ongoing learning:** A system can solve difficult or complex problems but does not learn from its operational experience. The provisional position raised in discussion is that this represents, at most, a minimal or borderline form of intelligence. Whether it is better classified as intelligence, narrow competence, or sophisticated information processing remains an explicit open question.
+
+**Profile 2 — Learning with limited generalization:** A system demonstrably learns from interaction or experience, but performs poorly outside familiar conditions. The provisional position is that this is intelligence, albeit constrained or domain-bound. Weak generalization is treated as a limitation to investigate, not automatic evidence that intelligence is absent. Whether and when the limitation can be overcome is an empirical question; improvement must not be presumed.
+
+**Profile 3 — Integrated adaptive intelligence:** A system combines learning, generalization, problem-solving, adaptation, and reliable metacognitive monitoring. This most closely resembles a richer or more conventional conception of intelligence and is the strongest profile in this provisional three-part distinction.
+
+This is a working conceptual taxonomy, not an accepted scientific classification or a validated scale. It does not yet establish that the profiles are discrete levels, that all systems develop through them, or that one necessarily progresses into another.
+
+### 3.2 Important distinction from the A/B/C experimental labels
+
+The three profiles above must not be confused with **System A, System B, and System C** in Section 5. The numbered profiles classify observed capability patterns. The lettered systems are proposed experimental conditions intended to isolate interaction, adaptation, and self-modification. In particular, Profile 3 does not require architectural self-modification, and System C's self-modification capability does not automatically establish Profile 3 intelligence.
+
 ## 4. Distinctions that must remain explicit
 
 | Concept | What is being investigated | What it does not establish by itself |
@@ -182,3 +198,4 @@ Operational self-modeling may be studied without assuming phenomenal self-awaren
 ## 12. Version history
 
 - **v0.1 — 2026-12-29:** First operational framework drafted from the foundational AIH discussion. Establishes a provisional multidimensional definition of intelligence, separates related concepts, formalizes Systems A/B/C, proposes candidate indicators, and identifies controls and revision conditions.
+- **v0.2 — 2026-12-29:** Adds a provisional three-profile distinction from the follow-up discussion: competence without ongoing learning; learning with limited generalization; and integrated adaptive intelligence. Explicitly separates these capability profiles from the A/B/C experimental-condition labels. This is a conceptual refinement, not empirical validation.
