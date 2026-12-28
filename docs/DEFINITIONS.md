@@ -4,7 +4,7 @@ These definitions are provisional and should be revised after literature review.
 
 | Term | Working meaning | Evidence caution |
 |---|---|---|
-| Intelligence | Capacity to learn, reason, generalize, solve problems, and adapt across contexts. | No single universally accepted operational definition. |
+| Intelligence | Provisional AIH working concept: capacity to acquire and use information to solve problems or achieve goals, with learning and adaptation treated as central indicators; generalization, transfer, and metacognitive monitoring characterize broader profiles. | No single universally accepted operational definition. Whether competence without ongoing learning qualifies as minimal intelligence remains open. |
 | Alien intelligence | Non-human intelligence whose substrate, organization, or cognitive profile differs materially from human biological cognition. | Research label; not consciousness or extraterrestrial origin. |
 | Complexity | Richness of organization, interactions, or representational capacity. | Complexity alone does not establish intelligence. |
 | Learning | Persistent capability or behavioral change resulting from data, feedback, or experience. | Distinguish parameter updates, in-context adaptation, and external memory. |
@@ -16,6 +16,16 @@ These definitions are provisional and should be revised after literature review.
 | Operational self-model | Representation of one's state, capabilities, limitations, or role. | Does not imply subjective experience. |
 | Individual identity | Persistent representation of oneself as a distinct entity. | AIH does not require it. |
 | Phenomenal consciousness | Subjective experience; there is something it is like to be the system. | No agreed decisive test for AI systems. |
+
+## Provisional capability profiles
+
+The following discussion-derived profiles are working distinctions, not validated categories or a universal hierarchy:
+
+1. **Competence without ongoing learning:** difficult task performance without learning from operational experience; borderline intelligence status remains unresolved.
+2. **Learning with limited generalization:** experience-based learning is present, while transfer beyond familiar conditions is weak; provisionally classified as intelligence with limitations.
+3. **Integrated adaptive intelligence:** learning, generalization, problem-solving, adaptation, and reliable metacognitive monitoring are combined.
+
+Do not confuse these numbered profiles with the separate System A/B/C experimental conditions in the operational framework. The profiles describe capabilities; the experimental labels describe conditions intended for causal comparison.
 
 ## Terminology rule
 
