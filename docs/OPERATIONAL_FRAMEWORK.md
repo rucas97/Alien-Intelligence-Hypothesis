@@ -55,6 +55,21 @@ In the first research discussion, we distinguished three conceptual profiles:
 
 This is a working conceptual taxonomy, not an accepted scientific classification or a validated scale. It does not yet establish that the profiles are discrete levels, that all systems develop through them, or that one necessarily progresses into another.
 
+The initial position concerning Profile 1 was explicitly retained when considering whether a system might solve a never-before-seen problem using existing capabilities. The key issue is what kind of novelty is involved; a novel instance within an existing domain is not equivalent to a problem whose variables, representations, or governing rules lie outside the system's prior scope.
+
+### 3.3 Degrees of problem novelty
+
+For research purposes, “unfamiliar problem” must be specified rather than used as a single category:
+
+1. **Novel instance:** New inputs or a new combination of known elements, while the domain, rules, and representational structure remain familiar.
+2. **Distribution shift:** Inputs or relationships differ substantially from prior examples, but the task and relevant variables remain within the system's representational and operational scope.
+3. **Out-of-domain task:** The problem belongs to a domain or task family not represented in the system's prior operational experience, although the system may possess transferable general capabilities.
+4. **Out-of-scope variables or rules:** The problem depends on variables, concepts, or governing relationships not included in the system's original task scope. To test this meaningfully, the experiment must still provide an observable interface or representation through which the system can encounter those variables. A variable that is wholly inaccessible to the system cannot be used to evaluate its response.
+
+These categories can overlap, and “unseen during operation” does not necessarily mean “unrepresented during training.” Studies must document both prior training exposure (to the extent knowable) and prior operational exposure.
+
+A strong test of generalization should distinguish recombination of familiar elements from transfer to genuinely new structures. A strong test of out-of-scope problem-solving must explain how the new variables become available to the system and what prior knowledge, if any, could support the solution.
+
 ### 3.2 Important distinction from the A/B/C experimental labels
 
 The three profiles above must not be confused with **System A, System B, and System C** in Section 5. The numbered profiles classify observed capability patterns. The lettered systems are proposed experimental conditions intended to isolate interaction, adaptation, and self-modification. In particular, Profile 3 does not require architectural self-modification, and System C's self-modification capability does not automatically establish Profile 3 intelligence.
@@ -199,3 +214,4 @@ Operational self-modeling may be studied without assuming phenomenal self-awaren
 
 - **v0.1 — 2026-12-29:** First operational framework drafted from the foundational AIH discussion. Establishes a provisional multidimensional definition of intelligence, separates related concepts, formalizes Systems A/B/C, proposes candidate indicators, and identifies controls and revision conditions.
 - **v0.2 — 2026-12-29:** Adds a provisional three-profile distinction from the follow-up discussion: competence without ongoing learning; learning with limited generalization; and integrated adaptive intelligence. Explicitly separates these capability profiles from the A/B/C experimental-condition labels. This is a conceptual refinement, not empirical validation.
+- **v0.3 — 2026-12-29:** Clarifies degrees of problem novelty (novel instance, distribution shift, out-of-domain task, and out-of-scope variables/rules) after discussion identified ambiguity in the term “unfamiliar.” Records that Profile 1's classification is not changed merely by solving a novel problem with existing capabilities; the type of novelty and evidence of learning must be distinguished.
