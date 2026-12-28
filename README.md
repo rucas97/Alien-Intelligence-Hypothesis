@@ -47,6 +47,7 @@ We will distinguish observations, interpretations, hypotheses, and speculation; 
 
 - `docs/HYPOTHESIS.md` — Expanded hypothesis and conceptual model.
 - `docs/DEFINITIONS.md` — Operational vocabulary.
+- `docs/OPERATIONAL_FRAMEWORK.md` — Working definition, measurable dimensions, System A/B/C profiles, experimental logic, controls, and revision conditions.
 - `docs/RESEARCH_QUESTIONS.md` — Questions and candidate tests.
 - `docs/COMPETING_EXPLANATIONS.md` — Alternatives and challenges.
 - `research/EVIDENCE_LEDGER.md` — Evidence and counterevidence.
