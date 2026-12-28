@@ -36,6 +36,22 @@ These are research directions, not established predictions. Refine and preregist
 
 **Candidate design:** Compare systems with and without persistent identity representations while controlling memory, task access, and feedback.
 
+## RQ7 — Is ongoing learning necessary for intelligence?
+
+**Question:** Should a system that demonstrates high task competence but cannot learn from its operational experience be classified as minimally intelligent, narrowly competent, or not intelligent?
+
+**Candidate approach:** Compare fixed-competence systems with systems that can learn from controlled experience, while measuring task breadth, transfer, adaptation, and retention. Develop explicit criteria for distinguishing task competence from learning-based intelligence.
+
+**Open issue:** This is partly a conceptual and measurement question. A study can characterize capabilities, but the boundary used to label them “intelligence” must be justified rather than assumed.
+
+## RQ8 — Learning with weak generalization
+
+**Question:** When does a system that learns reliably within familiar conditions but generalizes poorly qualify as intelligent, and what mechanisms allow its limitations to be overcome?
+
+**Candidate approach:** Measure within-distribution learning separately from transfer to held-out tasks and changed environments. Test whether additional interaction, varied feedback, memory, or adaptation improves transfer under controlled conditions.
+
+**Caution:** The possibility that poor generalization can be improved is a research proposition, not a guaranteed outcome.
+
 ## Candidate falsification and revision conditions
 
 AIH should be narrowed if developmental factors do not produce measurable effects in controlled comparisons; metacognition cannot be distinguished from prompt-following or confidence heuristics; results depend on contamination or scaffolding; or the “alien intelligence” category adds no explanatory value.
