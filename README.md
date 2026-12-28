@@ -15,13 +15,17 @@ The **Alien Intelligence Hypothesis (AIH)** proposes that intelligence is not ex
 1. **Possible substrate independence:** Biological neural tissue may be one substrate capable of supporting intelligence, but not necessarily the only one.
 2. **Developmental emergence:** Complexity alone is insufficient as an explanation. Architecture, training, experience, environmental interaction, feedback, memory, and adaptation may jointly contribute.
 3. **Cognitive non-equivalence:** Non-biological intelligence need not reproduce human identity, emotions, or developmental pathways.
-4. **Metacognitive significance:** Reliable identification of one's own limitations and reasoning about improvements may indicate higher-order intelligence. Verbal claims alone are insufficient.
-5. **Self-modification is not required:** It may be a possible developmental capability, not a prerequisite for AIH.
-6. **Self-awareness is a separate question:** Operational intelligence must be studied independently of subjective experience or phenomenal consciousness.
+4. **Recognition-led method development:** Recognizing that existing knowledge or methods are insufficient, independently developing a new method to understand or address the problem, and applying it effectively may demonstrate intelligence even without durable retention. Verbal claims alone are insufficient.
+5. **Memory is an additional capability:** Persistent retention can support cumulative learning and later reuse, but retention alone is not intelligence and is not required for every demonstrated intelligence-relevant problem-solving episode.
+6. **Self-modification is not required:** It may be a possible developmental capability, not a prerequisite for AIH.
+7. **Self-awareness is a separate question:** Operational intelligence must be studied independently of subjective experience or phenomenal consciousness.
 
 ## Important distinctions
 
 - **Learning:** Persistent change through training or experience.
+- **Recognition of insufficiency:** Detecting that existing knowledge or methods are inadequate.
+- **Method development:** Independently constructing a new approach to understand or address a problem.
+- **Durable retention:** Preserving information or methods for later use; an additional capability, not a prerequisite for recognition-led method development.
 - **Adaptation:** Changes in behavior or strategy in response to conditions.
 - **Metacognition:** Monitoring or reasoning about one's own processes, uncertainty, or performance.
 - **Self-modification:** Deliberate changes to code, parameters, tools, architecture, or learning mechanisms.
