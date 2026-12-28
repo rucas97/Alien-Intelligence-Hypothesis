@@ -17,6 +17,15 @@ These definitions are provisional and should be revised after literature review.
 | Individual identity | Persistent representation of oneself as a distinct entity. | AIH does not require it. |
 | Phenomenal consciousness | Subjective experience; there is something it is like to be the system. | No agreed decisive test for AI systems. |
 
+## Degrees of problem novelty
+
+- **Novel instance:** New input combination within a familiar task and rule structure.
+- **Distribution shift:** Changed input distribution or relationships while remaining within the task's broad scope.
+- **Out-of-domain task:** A task from a domain not previously encountered in operation.
+- **Out-of-scope variables or rules:** Variables, concepts, or governing relationships outside the system's original scope; evaluation requires an interface that makes the new information observable.
+
+These labels must be operationalized for each study. Novelty relative to operational experience is not necessarily novelty relative to pretraining or design.
+
 ## Provisional capability profiles
 
 The following discussion-derived profiles are working distinctions, not validated categories or a universal hierarchy:
