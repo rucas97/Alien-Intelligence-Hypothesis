@@ -65,3 +65,13 @@ These are research directions, not established predictions. Refine and preregist
 AIH should be narrowed if developmental factors do not produce measurable effects in controlled comparisons; metacognition cannot be distinguished from prompt-following or confidence heuristics; results depend on contamination or scaffolding; or the “alien intelligence” category adds no explanatory value.
 
 A hypothesis that cannot specify what evidence would count against it is not sufficiently testable.
+
+
+## RQ9 — Recognition and independent method development without durable retention
+**Question:** Can a system recognize that its existing knowledge or methods are insufficient, independently develop a new method to understand an unfamiliar problem, and apply that method effectively without retaining it after the task?
+
+**Candidate design:** Present problems with genuinely novel variables or relationships through an observable interface. Establish the system's available methods in advance; test whether it diagnoses a real limitation, constructs a method not directly retrieved or prescribed, and uses it to produce independently verifiable progress. Include controls for scripted uncertainty statements, retrieval, routine tool selection, and human scaffolding.
+
+**Measures:** Accuracy of limitation recognition, novelty and appropriateness of the developed method, quality of its application, and success relative to preregistered criteria. Test durable retention separately rather than making it a prerequisite for passing this capability test.
+
+**Interpretive caution:** A single successful episode can demonstrate recognition-led method development without demonstrating persistent learning, broad generalization, or stable cross-session capability. Temporary working state needed during the task is distinct from durable memory.
