@@ -36,12 +36,16 @@ Intelligence should be assessed as a multidimensional profile, not inferred from
 - **Generalization:** successful performance on tasks or conditions not directly encountered during learning.
 - **Transfer:** reuse of acquired knowledge or strategies in a meaningfully different context.
 - **Adaptation:** effective adjustment when task demands or environmental conditions change.
-- **Retention:** persistence of useful changes beyond the immediate interaction or context window.
+- **Retention:** persistence of useful changes beyond the immediate interaction or context window. This is an important developmental advantage, but is not a prerequisite for every demonstrated form of intelligence.
+- **Recognition of insufficiency:** detecting that existing knowledge, explanations, or methods are inadequate for the current problem.
+- **Method development:** independently constructing a new procedure, representation, or strategy to understand or address a problem beyond the direct application of an already available method.
 - **Robustness:** maintenance of capability under noise, perturbation, or distribution shift.
 - **Metacognitive monitoring:** estimates of confidence, uncertainty, performance, or limitations that correspond to independently measured outcomes.
 - **Strategic improvement:** selection of interventions that produce verified improvements, rather than merely proposing them.
 
 These dimensions are candidate indicators. No single dimension is sufficient by itself to establish general intelligence or AIH.
+
+Recognition of insufficiency, method development, and effective application form a distinct capability sequence. A system may demonstrate this sequence within a single problem-solving episode without retaining the resulting method afterward. Temporary working state needed during the episode should be distinguished from durable memory across episodes. A verbal declaration of uncertainty or a novel-looking proposal is not enough: recognition must correspond to an independently established limitation, and the developed method must produce verifiable progress.
 
 ### 3.1 A provisional three-profile distinction
 
@@ -49,7 +53,7 @@ In the first research discussion, we distinguished three conceptual profiles:
 
 **Profile 1 — Competence without ongoing learning:** A system can solve difficult or complex problems but does not learn from its operational experience. The provisional position raised in discussion is that this represents, at most, a minimal or borderline form of intelligence. Whether it is better classified as intelligence, narrow competence, or sophisticated information processing remains an explicit open question.
 
-**Profile 2 — Learning with limited generalization:** A system demonstrably learns from interaction or experience, but performs poorly outside familiar conditions. The provisional position is that this is intelligence, albeit constrained or domain-bound. Weak generalization is treated as a limitation to investigate, not automatic evidence that intelligence is absent. Whether and when the limitation can be overcome is an empirical question; improvement must not be presumed.
+**Profile 2 — Recognition-led method development:** A system can recognize that its existing knowledge or methods are insufficient for a problem, independently develop a new method to understand or address it, and apply that method effectively. The provisional position is that this is intelligence, even if the system does not retain the method after the problem is solved. Learning with limited generalization may accompany this profile, but persistent retention is not its defining criterion. The ability to preserve and reuse the method is an additional capability that can improve performance over time.
 
 **Profile 3 — Integrated adaptive intelligence:** A system combines learning, generalization, problem-solving, adaptation, and reliable metacognitive monitoring. This most closely resembles a richer or more conventional conception of intelligence and is the strongest profile in this provisional three-part distinction.
 
@@ -69,6 +73,18 @@ For research purposes, “unfamiliar problem” must be specified rather than us
 These categories can overlap, and “unseen during operation” does not necessarily mean “unrepresented during training.” Studies must document both prior training exposure (to the extent knowable) and prior operational exposure.
 
 A strong test of generalization should distinguish recombination of familiar elements from transfer to genuinely new structures. A strong test of out-of-scope problem-solving must explain how the new variables become available to the system and what prior knowledge, if any, could support the solution.
+
+### 3.4 Recognition-led method development
+
+The discussion has identified a capability that should not be reduced to persistent learning or memory:
+
+1. **Recognize:** identify that the current knowledge, explanation, or available methods are insufficient for the encountered problem.
+2. **Develop:** independently construct a new method, representation, or investigative procedure to understand the unfamiliar element or problem.
+3. **Apply:** use the developed method and produce observable, independently assessable progress.
+
+For the provisional Profile 2 classification, this sequence is sufficient evidence of an intelligence-relevant capability even if the method is not retained after the task. Durable memory and later reuse are additional capabilities, not the source of the intelligence demonstrated in the episode. The system may use temporary working state while solving the problem; this does not imply a requirement for persistent cross-episode memory.
+
+**Evidence requirements:** recognition must track a real limitation rather than a scripted statement; the method must be meaningfully new relative to the system's available procedures; and application must be evaluated against outcomes or controls. Researchers should distinguish method generation from merely selecting a known tool, retrieving a stored procedure, or producing a plausible verbal explanation. This criterion does not require phenomenal self-awareness or an individual identity.
 
 ### 3.2 Important distinction from the A/B/C experimental labels
 
@@ -215,3 +231,4 @@ Operational self-modeling may be studied without assuming phenomenal self-awaren
 - **v0.1 — 2026-12-29:** First operational framework drafted from the foundational AIH discussion. Establishes a provisional multidimensional definition of intelligence, separates related concepts, formalizes Systems A/B/C, proposes candidate indicators, and identifies controls and revision conditions.
 - **v0.2 — 2026-12-29:** Adds a provisional three-profile distinction from the follow-up discussion: competence without ongoing learning; learning with limited generalization; and integrated adaptive intelligence. Explicitly separates these capability profiles from the A/B/C experimental-condition labels. This is a conceptual refinement, not empirical validation.
 - **v0.3 — 2026-12-29:** Clarifies degrees of problem novelty (novel instance, distribution shift, out-of-domain task, and out-of-scope variables/rules) after discussion identified ambiguity in the term “unfamiliar.” Records that Profile 1's classification is not changed merely by solving a novel problem with existing capabilities; the type of novelty and evidence of learning must be distinguished.
+- **v0.4 — 2026-12-29:** Refines Profile 2 around recognition of insufficient knowledge or methods, independent development of a new method, and effective application. Clarifies that durable retention is an additional capability rather than a prerequisite for the intelligence demonstrated in a problem-solving episode; adds evidence cautions to distinguish genuine diagnosis and method development from verbal claims or retrieval.
