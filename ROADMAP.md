@@ -17,9 +17,9 @@
 - [ ] Philosophy of mind and machine consciousness (analytically separate).
 
 ## Phase 3 — Operationalization
-- [ ] Define measurable criteria for adaptive intelligence.
-- [ ] Define evidence standards for metacognition.
-- [ ] Define system boundaries and attribution rules.
+- [x] Draft provisional measurable dimensions and indicators for adaptive intelligence (see `docs/OPERATIONAL_FRAMEWORK.md`); literature validation remains pending.
+- [x] Draft provisional evidence standards for metacognition (see `docs/OPERATIONAL_FRAMEWORK.md`); literature validation remains pending.
+- [x] Draft initial system-boundary and attribution requirements (see `docs/OPERATIONAL_FRAMEWORK.md`); operational protocol remains pending.
 - [ ] Specify what would falsify or narrow each proposition.
 
 ## Phase 4 — Experimental design
