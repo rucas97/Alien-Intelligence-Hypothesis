@@ -36,6 +36,14 @@ These are research directions, not established predictions. Refine and preregist
 
 **Candidate design:** Compare systems with and without persistent identity representations while controlling memory, task access, and feedback.
 
+## RQ6a — What kind of novelty can a system handle without learning?
+
+**Question:** Can a system solve novel instances, distribution shifts, out-of-domain tasks, or problems involving variables and rules outside its original scope using only capabilities already acquired?
+
+**Candidate approach:** Construct evaluation sets that separately vary input novelty, distribution shift, task domain, variable representation, and governing rules. Record what information is available to the system and whether it can form or acquire a usable representation of new variables during the test.
+
+**Interpretive caution:** Success on a new instance is not equivalent to transfer across domains. Solving an out-of-scope problem with existing capabilities does not by itself demonstrate learning during operation.
+
 ## RQ7 — Is ongoing learning necessary for intelligence?
 
 **Question:** Should a system that demonstrates high task competence but cannot learn from its operational experience be classified as minimally intelligent, narrowly competent, or not intelligent?
