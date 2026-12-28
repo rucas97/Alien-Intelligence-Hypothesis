@@ -5,6 +5,7 @@ Use this file to separate empirical observations from interpretations and specul
 | ID | Claim or observation | Evidence type | Source / dataset | Supports or challenges | Limitations | Status |
 |---|---|---|---|---|---|---|
 | E-0001 | Initial discussion proposes possible substrate-independent, developmentally emergent intelligence. | Conceptual starting point | Project discussion; no external source | Motivates AIH | Not empirical evidence | Hypothesis only |
+| E-0002 | Three provisional capability profiles were proposed: competence without ongoing learning (borderline intelligence status unresolved); learning with weak generalization (provisionally intelligence with limitations); and integrated learning, generalization, problem-solving, adaptation, and metacognitive monitoring (richer intelligence profile). | Conceptual position from research discussion | AIH project discussion, 2026-12-29; no external source | Refines the working definition and motivates RQ7/RQ8 | Conceptual classification only; no empirical validation or literature review yet | Working proposal |
 
 ## Entry template
 
